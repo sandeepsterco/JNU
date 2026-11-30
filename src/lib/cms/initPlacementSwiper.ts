@@ -38,7 +38,7 @@ export async function InitPlacementSwiper(root: HTMLElement): Promise<() => void
           grabCursor: true,
           breakpoints: {
             320: {
-              slidesPerView: 2,
+              slidesPerView: 1,
               spaceBetween: 0
             },
             768: {
