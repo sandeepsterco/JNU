@@ -346,23 +346,24 @@ to { stroke-dashoffset: 0; }
     .research_section .research_header{ padding-top: 10rem;}
 }
 @media (max-width:991px){
+    .sch_facilities{padding-block: 3rem;}
     .research_section .research_header{ padding-top: 4rem;}
+    .facility_des_grid{grid-template-columns: repeat(2, 1fr);}
+    .facility_dep_grid{grid-template-columns: 1fr;}
+    .school_facity_grid{grid-template-columns: 1fr;gap: 3rem;}
+    .facility_dep_list ul{padding-left: 2rem;}
+    .facility_dep_list{max-width: 100%;}
+    .school_facity_dep_cnt{max-width: 100%;}
+    .school_facity_dep_cnt h5{padding: 0;margin-bottom: 2rem;}
+    .facility_des{ padding-block: 5rem 3rem;}
+    .facility_des_grid{gap: 2.5rem 2rem;}
+    .facility_dep_grid{padding-block: 3rem;gap: 2.5rem;}
 }
 @media (max-width:767px) {
     .school_research_section .research_header .head_title { max-width: 100%; }
-     .school_research_section .research_header a{
-        justify-content: center;
-        align-items: center;
-        width: 2.4rem;
-        height: 2.4rem;
-        padding: .5rem;
-        display: inline-flex;
-     }
-     .happ_card_image .happ_card_title,.happ_card_blue .happ_card_title {
-         top: auto;
-        bottom: 3rem;
-}
-
+    .school_research_section .research_header a { justify-content: center; align-items: center; width: 2.4rem; height: 2.4rem; padding: .5rem; display: inline-flex; }
+    .happ_card_image .happ_card_title,.happ_card_blue .happ_card_title { top: auto; bottom: 3rem; }
+    .facility_des_grid{grid-template-columns: 1fr;}
  }
 
 /* SAS About Aria Start */
