@@ -173,11 +173,8 @@ to { stroke-dashoffset: 0; }
     .our_department_list li { padding-right: 3rem; }
  }
 @media(max-width:991px) {
-    .school_studyat_bottom { grid-template-columns:  1fr; margin-inline: 0; padding-inline: 2rem;padding-block: 0.9rem; }
+    .school_studyat_bottom { grid-template-columns:  1fr; margin-inline: 0; padding-inline: 2rem;padding-block: 0.9rem;gap: 1rem; }
     .school_studyat_left { justify-content: center; }
-    .school_studyat_right { display: grid; grid-template-columns: 1fr; gap: 1rem; }
-    .school_studyat_right ul { justify-content: center; margin-block: 0.8rem; }
-    .school_study_btn { justify-content: center; }
 
  }
 @media(max-width:767px) {
