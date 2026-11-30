@@ -194,6 +194,9 @@ body:has(.side_hamburger.is-open) .site_nav{transform:translateY(var(--hamb-widt
     .search_btn, .phone_icon{display: none;}
     .hamburger_menu, .hamburger_menu.is-open{display: none;}
     .nav_right button img{filter:brightness(0) invert(1);}
+    .header_fix{ background-color: var(--color-06); padding-block: 1.5rem;}
+    .hamb_btn{display: none;}
+    .mobile_sidemenu{display: block;}
     .home_header.header_fix{ background-color: var(--color-06); padding-block: 1.5rem;}
 }
 @media(max-width:767px) {
