@@ -40,11 +40,19 @@
 .header_right_top ul li a { font: var(--font-18); color: var(--color-cf); font-weight: 500; }
 .header_right_top ul li a:hover { color: var(--color-23); }
 .right_header_btm { display: flex; align-items: center; }
+/* Inner page header css Mobile view */
+
 
 
 @media (max-width:991px){
     .header_right_top{ display: none;}
     .school_header_logo .school_filter_wrap{display: none;}
+    .main_header.main_innerpage .site_navbar { max-width: 20rem; }
+    .main_header.main_innerpage.header_fix .site_navbar { max-width: 28rem; }
+    .main_header.main_innerpage .nav_right button img { filter: brightness(1) invert(0); }
+    .main_header.main_innerpage.header_fix .main_logo { display: none; }
+    .main_header.main_innerpage.header_fix  .logo_white{ display: block!important; }
+    .main_header.main_innerpage.header_fix .nav_right button img { filter: brightness(0) invert(); }
 }
 
 

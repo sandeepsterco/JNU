@@ -35,8 +35,8 @@ export async function InitResearchSwiper(root: HTMLElement): Promise<() => void>
         grabCursor: true,
         breakpoints: {
             320: {
-                slidesPerView:1,
-                spaceBetween: 0
+                slidesPerView:2,
+                spaceBetween: 5
             },
             768: {
                 slidesPerView:2,
