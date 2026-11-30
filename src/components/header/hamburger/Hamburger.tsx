@@ -4,10 +4,12 @@ import { APPLY_NOW, BASE_URL } from "@/config/config";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import type { HamburgerMenuItem } from "../Header";
+import MobileMenu from "../mobilemenu/mobilemenu";
 
 export default function Hamburger({ data, parentSlug=''}: { data: HamburgerMenuItem[],parentSlug?:string; }) {
   console.log('hamburger data', data);
   const [isOpen, setIsOpen] = useState(false);
+  const [isMobilemenu, setMobilemenu] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
 
   const closeMenu = () => setIsOpen(false);
@@ -70,6 +72,23 @@ export default function Hamburger({ data, parentSlug=''}: { data: HamburgerMenuI
             className="img-fluid"
           />
         </button>
+         <button
+          className="mobile_sidemenu"
+          type="button"
+          onClick={() => setMobilemenu((prev) => !prev)}
+          aria-label="Open menu"
+        >
+          <img
+            src="/images/icons/hemburgure-icon.svg"
+            alt="hamburger"
+            className="img-fluid"
+          />
+        </button>
+               <MobileMenu
+  isMobilemenu={isMobilemenu}
+  setMobilemenu={setMobilemenu}
+/>
+
 
       </div>
 
