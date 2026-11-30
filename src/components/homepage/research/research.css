@@ -52,5 +52,7 @@
     .research_bx_bottom{padding:8rem 1.7rem 2rem;background:linear-gradient(to top,rgb(0 0 0 / 56%),transparent);}
     .research_slider_bx p{color: var(--color-white); margin-inline:0;padding-block:0;font:var(--fw-300) 1.4rem / 1.66 var(--stack);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
     .research_slider_bx:before{left:0;max-width:calc(100% - 4rem);background:linear-gradient(to right,var(--color-cf) 0%,var(--color-cf) 75%,var(--color-fa) 75%,var(--color-fa) 100%);}
-
+    .research_slider_bx::after { background: linear-gradient(to right, var(--color-cf) 0%, var(--color-cf) 75%, var(--color-fa) 75%, var(--color-fa) 100%); height: 0.4rem; z-index: 999; right: 4rem; }
 }
+
+

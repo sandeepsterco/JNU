@@ -72,6 +72,8 @@
     .placement_logos{padding-block:4.5rem 2rem;}
     .placement_wrapper > .container { padding-inline: 3rem; }
     .alumni_slider_section .swiper-slide .alumni_img img { max-height: 28rem; }
+    .placement_cnt h4 { font: var(--fw-300) 1.8rem / 1.5 var(--stack); }
+    .placement_cnt figcaption span{ padding-right: 0.3rem;}
 
 }
 @media(max-width:768px){
@@ -89,13 +91,13 @@
     .placement_right ul li:before{background:linear-gradient(to right,var(--color-fa) 0%,var(--color-fa) 80%,var(--color-cf) 80%,var(--color-cf) 100%);}
     .placement_grid{padding-top:2.9rem;gap:3.6rem;}
     .placement_Bx>figure>img{aspect-ratio:342 / 320;object-fit:cover;object-position:top center;}
-    .placement_cnt{max-width:13.7rem;margin-left:auto;margin-bottom:auto;position:absolute;padding-top:2rem;justify-content:start;top:50%;transform:translateY(-50%);}
+    .placement_cnt{max-width:13.7rem;margin-left:auto;margin-bottom:auto;position:absolute;padding-top:2rem;justify-content:start;top:auto; bottom:4rem;}
     .placement_cnt figcaption span{font:var(--fw-normal) 3.8rem / 1.33 var(--stack);letter-spacing:-0.182rem;color:var(--color-white);}
     .placement_cnt figcaption{font:var(--fw-normal) 1.4rem / 1 var(--stack);color:var(--color-white);font-weight:600;}
     .placement_cnt p{font:var(--fw-300) 1.4rem / 1.5 var(--stack);}
     .placement_right ul li h4{font:var(--fw-normal) 4.8rem / 1 var(--stack);letter-spacing:-0.23rem;}
-    .placement_right ul li h4>sup{font:var(--fw-600) 3rem / 1 var(--stack);top:-.5em;left:0.1em;}
-    .placement_right ul li h4 span{font: var(--fw-600) 3rem / 1 var(--stack);letter-spacing: 0;}
+    .placement_right ul li h4>sup{font:var(--fw-600) 3rem / 1 var(--stack);top:-.6em;left:0.1em;}
+    .placement_right ul li h4 span{font: var(--fw-600) 2.6rem / 1 var(--stack);letter-spacing: 0; padding-left: 0.4rem;}
     .placement_logos{width:100%;max-width:24.6rem;margin-inline:auto;padding-block:0rem 0;}
     .placement_logo_pagination{display: flex;justify-content: center; gap: 0.5rem;}
     .placement_logo_pagination .swiper-pagination-bullet{background-color:rgb(35 31 32 / 20%) !important;width:.5rem !important;height:.5rem !important;}

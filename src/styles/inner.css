@@ -28,6 +28,7 @@
 @media(max-width:768px){
     .leadership_section { padding-block: 3rem; }
     .leadership_grid { grid-template-columns: repeat(2, 1fr); } 
+    
 }
 
 @media(max-width:575px){
@@ -102,6 +103,15 @@ video{display:block;width:100%;height:100%;object-fit:cover;}
  .at_glance_Bx { padding-inline: 10rem; }
 .ranked_flex { padding-inline: 3rem; }
  }
+
+@media (max-width:767px) {
+ .jnu_title_header blockquote{ font: var(--font-18);}
+
+}
+
+
+
+
 .about_research { padding-block: 14.3rem 20rem; }
 .about_research_grid { display: grid; grid-template-columns: repeat(2, 1fr); background-color: var(--color-white); align-items: center; }
 .about_research_grid a span { width: 3rem; height: 3rem; border: 1px solid var(--color-cf); text-align: center; display: block; padding: 0.7rem 1rem; }
@@ -1427,9 +1437,18 @@ video{display:block;width:100%;height:100%;object-fit:cover;}
     .place_com_trend { padding-block: 7.5rem; }
     .place_com_trend h5{padding-left: 5rem;}
     .pc_trenlft_text { margin-bottom: 6.7rem; padding-left: 5rem; }
-    .pc_tredrgt { padding-left: 3.55rem; }
+    .pc_tredrgt { padding-left: 3.55rem; }    
+}
+
+
+@media (max-width:767px){
+    .place_fact_main { padding-inline: 2rem; padding-block: 3rem;}
+    .place_fact_main:after, .place_fact_main:before{ display: none;}
+    .place_fact_grid .plaec_factbx h3{font: var(--font-48);}
     
 }
+
+
 
 /* Placements Overview CSS End*/
 /* Current opening at JNU Start*/
@@ -1909,6 +1928,11 @@ video{display:block;width:100%;height:100%;object-fit:cover;}
 .outdoor_title_header { text-align: center; }
 .outdoor_title_header .font21 { margin-bottom: 3rem; color: var(--color-cf); font-weight: 500; }
 .outdoor_title_header blockquote { font: var(--font-16); font-weight: 300; color: var(--color-23); line-height: 1.7; margin-bottom: 2.4rem; }
+
+
+
+
+
 /* Gymnasium Section CSS Start */
 .gymnasium_section { padding-block: 11rem 14rem; position: relative; width: 100%; }
 .gymnasium_foundation { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: 2.5rem; }
@@ -1957,6 +1981,7 @@ video{display:block;width:100%;height:100%;object-fit:cover;}
     .key-events_right{padding-inline:10.9rem 4.7rem;}
     .key-events_grid{gap:1.6rem;padding-bottom:6.4rem;}
 }
+
 
 
 
@@ -2026,10 +2051,19 @@ video{display:block;width:100%;height:100%;object-fit:cover;}
     .digital_e_resrce .container-lg{max-width:min(1118px,81.8448023vw);}
     .dgtl_resrce_grd{grid-template-columns:auto 50.28%;}
     .dgtl_resrce_lft ul li:not(:last-child){margin-bottom:1rem;}
-
+    .digital_e_resrce { margin-top: 5rem; }
 }
 
+@media (max-width:767px){
+    .notble_grd{ display: block;}
+    .notble_right{ max-width: 100%; padding-top: 3rem;}
+    .dgtl_resrce_grd{ display: flex; flex-direction: column-reverse;}
+    .fac_sec .place_fact_grid { flex-wrap: wrap; display: grid; grid-template-columns: repeat(2, 1fr); }
+}
 
+@media (max-width:480px){
+    .lbry_ovrvw_grid { grid-template-columns: repeat(1, 1fr); }
+}
 
 .industours_section{width:100%;}
 .industours_section .industours_grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;background-color:var(--color-23);padding-block:1rem;}
@@ -2103,8 +2137,15 @@ video{display:block;width:100%;height:100%;object-fit:cover;}
     .industours_section .industours_bx { grid-template-columns: minmax(0, 50%) minmax(0, 1fr); }
     .industours_section .industours_grid_2{  grid-template-columns: repeat(2, minmax(0, 1fr));}
     .gymnasium_section { padding-block: 6rem 5rem; }
-    .partnership-sec { padding-bottom: 6rem; }
+    .partnership-sec { padding-bottom: 6rem; }    
+    .dgtl_resrce_rght figure{ height: 100%;}
+    .dgtl_resrce_rght figure img{ height: 100%; object-fit: cover;}
+    .dgtl_resrce_lft{ padding-block: 2rem;}
 
+}
+@media(max-width:480px){
+.dgtl_resrce_lft{ padding-inline: 2rem;}
+.place_fact_grid .plaec_factbx h3 { font: var(--font-36); }
 
 }
 
@@ -2217,8 +2258,20 @@ video{display:block;width:100%;height:100%;object-fit:cover;}
     .learning_grid{gap:1.5rem;margin-top:1.5rem;}
     .learning_section .smart_class{padding-block:7rem 0;}
     .learning_section .smart_class h4{margin-bottom:1rem;}
-    .learning_section .smart_class blockquote{margin-bottom:4rem;}
+    .learning_section .smart_class blockquote{margin-bottom:2rem;}
 
+}
+
+
+@media (max-width:767px){
+    .learning_facillities { border: none; grid-template-columns: 100%; gap: 4rem; }
+    .learning_facillities_right{ max-width: 100%;}
+    .learning-facilities .right-content { margin-left: 0; }
+    .learning_secoRow{ padding-top: 4rem;}
+    .learning_secoRow{ display: flex; flex-direction: column-reverse;}
+    .learning_secoRow_right{ max-width: 100%; }
+    .learning_secoRow{gap: 3rem;}
+    .learning_grid { gap: 1.5rem; margin-top: 3rem; }  
 }
 
 /* .auditoriums .auditoriums_grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 0; background-color: var(--color-23); padding-block: 1rem; }
@@ -2252,7 +2305,7 @@ video{display:block;width:100%;height:100%;object-fit:cover;}
 .auditoriums .auditoriums_grid_2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;background-color:var(--color-23);padding-bottom:1rem;}
 .auditoriums .auditoriums_audi_bx{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;min-width:0;}
 .auditoriums .auditoriums_audi_bx figure{margin:0;min-width:0;overflow:hidden;}
-.auditoriums .auditoriums_audi_bx figure img{display:block;width:100%;height:100%;object-fit:cover;}
+.auditoriums .auditriums_audi_bx figure img{display:block;width:100%;height:100%;object-fit:cover;}
 .auditoriums .auditoriums_audi_bluebx{background-color:var(--color-06);position:relative;padding:4.3rem;}
 .auditoriums .auditoriums_audi_bluebx p{line-height:2.6rem;color:var(--color-white);font:var(--font-18);font-weight:300;max-width:70%;}
 .auditoriums .auditoriums_audi_bluebx h3{font:var(--font-56);font-weight:400;margin-bottom:1rem;line-height:1.2;color:var(--color-white);}
@@ -2274,6 +2327,18 @@ video{display:block;width:100%;height:100%;object-fit:cover;}
 .newauditoriums_header{margin-top:5.6rem;text-align:left;padding-bottom:15rem;}
 .newauditoriums_header .font21{margin-bottom:3rem;color:var(--color-cf);font-weight:500;}
 .newauditoriums_header blockquote{font:var(--font-16);font-weight:300;line-height:1.7;}
+
+@media (max-width:991px){
+    .exa-resul { padding-block: 4rem; }
+    .exa_bottom { padding-block: 5rem 0; }
+    .exa-resul blockquote br{ display: none;}
+    .exa-resul-grid { grid-template-columns: repeat(1, 1fr); }
+    .exa-resul blockquote{ margin-bottom: 0;}
+    .learning-facilities { padding-block: 5rem 0; }
+
+}
+
+
 
 .laboratories{margin-bottom:12rem;}
 .laboratories_grid{display:grid;grid-template-columns:49.3% auto;align-items:center;background-color:var(--color-white);position:relative;}
@@ -2465,6 +2530,17 @@ video{display:block;width:100%;height:100%;object-fit:cover;}
 }
 
 
+@media (max-width:767px){
+    .auditoriums .auditoriums_stage_global { padding-inline: 0 2rem; }
+
+}
+
+@media (max-width:640px){
+    .laboratGrid_3 { grid-template-columns: repeat(1, 1fr);}
+    .learning_grid { grid-template-columns: repeat(1, minmax(0, 1fr));}
+    
+}
+
 
 /* .national_image figure img{ opacity: 0.4;} */
 .campus_overlay h4 sup{font:var(--font-30);top:-2.5rem;}
@@ -2554,7 +2630,38 @@ video{display:block;width:100%;height:100%;object-fit:cover;}
     .rank_best_wrapper { margin-top: 3.7rem; }
     .glance_logos { margin-top: 3.8rem; }
     .vibrant_campuses .col-lg-8{width: 100%;}
+    .auditoriums .auditoriums_grid { grid-template-columns: repeat(1, 1fr); }
+    .auditoriums_grid{ padding: 5rem 3rem;}
+    .auditoriums .auditoriums_bx { grid-template-columns: repeat(2, 1fr); gap: .5rem; padding-block: 4.5rem 0; }
+    .auditoriums .auditoriums_grid_2{ padding-inline: 3rem; padding-bottom: 4.5rem;}
+    .learning_section { padding-block: 0 5rem; }
+    .auditoriums .auditoriums_bx2 { grid-template-columns: repeat(2, 1fr); gap: .5rem; }
+    .auditoriums .auditoriums_grid_2{grid-template-columns: repeat(1, 1fr);}
+    .auditoriums_bx2 figure img{ max-height: 50rem; object-fit: cover;}
+    .edu_resor_right { padding-inline: 0; }
+    .expert_section .container-lg{max-width: min(100%);}
+    .curriculum_sec .container-lg{max-width: min(100%);}
+    .brands_sec{ padding-block: 5rem;}
+    .curriculum_sec { padding-block: 0 5rem; }
+    .laboratories_grid .laboratories_rgtsec{ max-width: 100%; padding-right: 5rem;}
+    .domain_skill .container-lg .container{ padding-inline: 0;}
  }
+
+@media(max-width:767px){
+ .laboratories_grid{grid-template-columns: 100%;}
+ .laboratories_grid .laboratories_rgtsec{ padding: 3rem; margin: 0;}
+ .edu_resor{ display: flex; flex-direction: column-reverse; padding-inline: 0;}
+ .auditoriums .auditoriums_grid_2{ padding-inline: 1.6rem;}
+ .auditoriums .auditoriums_grid{ padding-inline: 1.6rem;}
+ .edu_resor_right{ max-width: 100%;}
+.laboratories_grid .laboratories_rgtsec p { margin-bottom: 0; }
+.brands_list ul { grid-template-columns: repeat(4, 1fr);}
+.curriculum_guid_grid { grid-template-columns: 100%; gap: 4rem; }
+.curriculum_guid_grgt{ max-width: 100%;}
+}
+
+
+
 @media(max-width:575px){
     .vibrant_grid { grid-template-columns: repeat(1, 1fr); }
     .vibrant_Bx figure { max-height: 25.3rem; overflow: hidden; }
@@ -2646,24 +2753,69 @@ video{display:block;width:100%;height:100%;object-fit:cover;}
     .vison-content { padding-block: 2rem; padding-inline: 2.5rem 3.3rem; }
     .mission-content ul { grid-template-columns: repeat(1, 1fr); gap: 2rem; }
     .missionDrk { padding-inline: 2.5rem 1.3rem; }
+    .advancing_knowled .container, .advancing_knowled .container-lg{ max-width: min(100%);}
+    .advancing_contentbx { padding-block: 2rem 2.5rem; padding-inline: 2rem 1rem; }
+    .highlights_section .max-container{ max-width: 100%; padding-left: 3rem;}
+    .research-strategy .container, .research-strategy .container-lg{max-width: min(100%);}
+    .research-strategy .container-lg .container{ padding: 0;}
+    .research-facili .container-lg{max-width: min(100%);}
+    .resea_grid{ align-items: normal;}
+    .ambed_chri_vimis .container{max-width:min(100%);}
+    .abt_ambed_chair .container{max-width:min(100%);}
+    .ambed_chair_evet{ padding-block: 5rem;}
  }
 @media(max-width:768px) {
     .at_glance_Bx ul { grid-template-columns: repeat(2, 1fr); }
     .about_research_grid { grid-template-columns: 1fr }
     .about_research_right { padding: 2rem; }
-    .addition_section figure { margin-bottom: 0.5rem; }
+    .addition_section figure { margin-bottom: 0.5rem; } 
  }
-@media(max-width:575px){
-    .at_glance_Bx ul { grid-template-columns: repeat(1, 1fr); }
-    .vison_missDrk { grid-template-columns: 1fr; }
-    .vison_missDrk > figure img { display: none; }
-    .mission-content { padding-block: 2.7rem 2.9rem; }
+
+ 
+@media(max-width:767px){
+    .advancing_res_grid { grid-template-columns: repeat(1, 1fr); }
+    .advancing_knowled { padding-block: 5rem; }
+    .highlights_slider_bx { min-height: 13rem; }
+    .researchStra_list ul { grid-template-columns: repeat(2, 1fr); }
+    .resea_grid{grid-template-columns: repeat(1, 1fr);}
+    .research-facili { padding-bottom: 5rem; }
+    .research-strategy.research-area { padding-bottom: 5rem; }
+    .highlights_section { padding-block: 0 5rem; }
+    .research-strategy .container-lg{ padding-bottom: 5rem;}
+    .research-strategy{padding-block:0 5rem;}
+    .resea_contant{ padding: 0 2.5rem;}
+    .ambed_chir_grid {grid-template-columns: 100%;}
+    .ambed_rgt { max-width: 100%; }
+    .ambed_chri_vimis { margin-block: 4rem 3.7rem; }
+    .abt_ambed_grid, .abt_ambed_legrid{grid-template-columns: 100%;}
+    .abt_ambed_grid .abt_ambed_rgt { max-width: 100%;  }
+    .abt_ambed_grid, .abt_ambed_legrid{gap: 3rem;}
 
 }
 
 
 
 
+
+@media(max-width:640px){
+    .at_glance_Bx ul { grid-template-columns: repeat(1, 1fr); }
+    .vison_missDrk { grid-template-columns: 1fr; }
+    .vison_missDrk > figure img { display: none; }
+    .mission-content { padding-block: 2.7rem 2.9rem; }
+    .auditoriums .auditoriums_bx { grid-template-columns: repeat(1, 1fr); }
+    .auditoriums .auditoriums_stage_global { padding-inline: 0; }    
+    .auditoriums .auditoriums_bx2 { grid-template-columns: repeat(1, 1fr); gap: 1.5rem; }
+    .auditoriums .auditoriums_audi_bx{ grid-template-columns: repeat(1, minmax(0, 1fr));}
+    .brands_list ul { grid-template-columns: repeat(2, 1fr); }
+    .highlights_section .max-container { max-width: 100%; padding-left: 1.6rem; padding-right: 1.6rem; }
+}
+
+
+@media(max-width:480px){
+    .researchStra_list ul { grid-template-columns: repeat(1, 1fr); }
+    .research-strategy.research-area blockquote{ line-height: 1.5;}
+
+}
   
 
 
@@ -2840,13 +2992,24 @@ video{display:block;width:100%;height:100%;object-fit:cover;}
 }
 
 
+@media (max-width:991px){
+    .libraries_sec .collabo_foundation { padding-block: 5rem; }
+    .sch_about_overview .jnu_title_header { margin-bottom: 3rem; }
+}
+
+
+
+
 
 @media (max-width:768px){
     .glance_logos ul{grid-template-columns: 1fr;}
     .glance_logos ul li{padding-bottom: 2rem;border: none;border-bottom: 1px solid #ccc;}
     .glance_logos ul li:nth-last-child(-n+3){border-bottom: 0.1rem solid #ccc;}
     .glance_logos ul li h5{min-height: auto;}
-    .corevalues_Bx{grid-template-columns: repeat(1, 1fr);}
+    .corevalues_Bx{grid-template-columns: repeat(1, 1fr);}    
+    .librarians_grid { grid-template-columns: repeat(1, 1fr); gap: 5rem;}
+    .sch_about_overview { padding-block: 5rem 0; }
+
 }
 
 .career_pathmain { padding-block: 12rem 12rem; background-color: var(--color-38); }
@@ -2881,6 +3044,16 @@ video{display:block;width:100%;height:100%;object-fit:cover;}
 .about_faqmain ul li { font: var(--font-14); margin-bottom: 1rem; font-weight: 300; line-height: 1.7; color: var(--color-23); }
 .about_faqmain ul li a, .about_faqmain p a{color: var(--color-cf);font-weight: var(--fw-medium);}
 .common_table_main {padding-block: 12rem ;}
+
+@media (max-width:1536px){
+    .about_faqmain { padding-bottom: 6rem; }
+    
+}
+@media (max-width:991px){
+    .notable_attributes .container-lg { max-width: min(100%); }
+    .digital_e_resrce .container-lg { max-width: min(100%);}
+}
+
 /****************** School About Us end*******************/
 
 
