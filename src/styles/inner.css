@@ -2790,11 +2790,15 @@ video{display:block;width:100%;height:100%;object-fit:cover;}
     .abt_ambed_grid, .abt_ambed_legrid{grid-template-columns: 100%;}
     .abt_ambed_grid .abt_ambed_rgt { max-width: 100%;  }
     .abt_ambed_grid, .abt_ambed_legrid{gap: 3rem;}
+    .ameb_fea_event{grid-template-columns: 100%;}
+    .ameb_fea_event_content{ padding: 3rem;}
+    .ambed_chairovr { padding-block: 5rem; }
+    .ambed_vimis_grid { grid-template-columns: repeat(1, 1fr);}
+    .ambed_vimis_grid .ambed_vimision_bx { padding: 3rem; }
+
+
 
 }
-
-
-
 
 
 @media(max-width:640px){
@@ -2814,6 +2818,8 @@ video{display:block;width:100%;height:100%;object-fit:cover;}
 @media(max-width:480px){
     .researchStra_list ul { grid-template-columns: repeat(1, 1fr); }
     .research-strategy.research-area blockquote{ line-height: 1.5;}
+    .ambed_thre_grid {grid-template-columns: repeat(1, 1fr);}
+
 
 }
   
