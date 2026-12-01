@@ -2924,7 +2924,8 @@ video{display:block;width:100%;height:100%;object-fit:cover;}
 .inno_incu_grid_bx_right .jnu_title_header { text-align:left; }
 .inno_incu_grid_bx_right{ padding-inline: 20rem 2rem; border-left: 1px solid #cecece;}
 .inno_incu_grid_bx_left{ padding-right: 20rem;}
-.inno_listing ul.custom_lists li{ margin-bottom: 2.5rem;}
+.inno_listing ul.custom_lists li{ margin-bottom: 2.5rem;font-weight: var(--fw-300);}
+.inno_listing ul.custom_lists li strong{font-weight: bold;}
 .inno_listing ul.custom_lists li::before{ width: 0.7rem; height: 0.7rem; background-color: var(--color-f2);}
 .sch_dir_msg_grid figure { position: sticky; top: 10rem; height: auto;}
 .sch_dir_msg_grid figure::before{content:""; position:absolute; top:-3.7rem; left:3rem; width:9.4rem; height:7.6rem; background:url(/images/quote.svg) no-repeat; background-size: cover;}
